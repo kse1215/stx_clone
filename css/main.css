@@ -26,6 +26,10 @@ body{
     font-family: "Noto Sans KR", sans-serif;
 }
 /* 공통영역 */
+.wrap{
+    position: relative;
+    display: block;
+}
 .container{
     width: 100%;
     max-width: 1200px;
